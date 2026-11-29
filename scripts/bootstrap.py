@@ -48,6 +48,7 @@ LABELS = {
     "needs owner": ("EDEDED", "Nobody has claimed this yet. Comment to take it"),
     "good first issue": ("7057FF", "A friendly place to start"),
     "help wanted": ("008672", "Extra hands welcome"),
+    "town-setup": ("A3E4D7", "Planning and setup for new towns deploying Swapatron"),
 }
 
 
