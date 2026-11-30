@@ -23,4 +23,11 @@ Drawings that people have turned into files live here, one folder per drawing.
 **License:** CC-BY-SA-4.0 (documents and art) or CERN-OHL-S-2.0 (hardware designs)
 ```
 
+## Habitats at the Technology Petting Zoo
+
+To keep a habitat at the technology petting zoo:
+1. Ensure shelter components meet durability and weatherproofing standards.
+2. Maintain clean feed/part rotation areas and clear signage.
+3. Check and log conditions weekly to keep the habitat thriving.
+
 Nothing here is the chosen design. Every submission is an idea.
