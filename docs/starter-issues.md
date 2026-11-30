@@ -49,6 +49,7 @@ Also create:
 | Box check log (standing issue for weekly check reports) | `needs owner` |
 | Build day sign-up (open in April 2027) | `needs owner` |
 | One issue per bounty in `BOUNTIES.md`, titled "Bounty (points): job" | `bounty` |
+| Design and prototype the sensor node | bounty, hardware, electronics, needs owner |
 | Confirm with the lab whether parcels can be received, then remove the notice in `ASKS.md` | `needs owner` |
 
 Also create the `ask`, `bounty`, `decision`, `challenge`, and `event` labels. The "Ask for a part" and "This won't work because" forms need their labels to exist.
