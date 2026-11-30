@@ -115,7 +115,7 @@ def build_issues():
         items.append(issue(
             f"Decision {num}: {question}", ["decision"],
             f"{NOTHING_DECIDED}\n\n**Question {num} in [DECISIONS.md]({BLOB}/DECISIONS.md):** {question}\n\n"
-            f"**Status:** {LINK_RE.sub(r'\\1', status)}\n\n"
+            f"**Status:** {LINK_RE.sub(r'\1', status)}\n\n"
             "Comments are open now, and until Sunday, February 21, 2027. Maintainers post a proposed answer "
             "between February 22 and 28, and final comments close March 14. Tell us what you think, "
             "even if it is just a thumbs up or a thumbs down on the question."))

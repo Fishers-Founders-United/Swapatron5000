@@ -17,7 +17,7 @@ We add power, light, and sensing to the box. This is Phase 5 work, but planning 
 |---|---|---|
 | Power | Small solar panel, charge controller, battery | Needs owner |
 | Lighting | LED strip that turns on when the door opens | Needs owner |
-| Sensor node | Temperature, humidity, and a door switch | Needs owner |
+| Swappy | Temperature, humidity, and a door switch | Needs owner |
 | Radio link | Sends sensor data out. Lab Wi-Fi or LoRa | Needs a decision |
 
 The detailed briefs for power, safety, and radio live in [integrations/](../integrations/README.md). Start there.
