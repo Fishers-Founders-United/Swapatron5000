@@ -45,3 +45,36 @@ A sensor adds information, not safety by itself. A person who checks the box eve
 3. Post it. Others will comment. A short, honest brief is better than a polished one.
 4. Say if an AI helped. See [ai-contribute.md](../../docs/ai-contribute.md).
 5. Anything involving a battery, a lock, a camera, or structure needs review by a qualified person before it is built.
+# Battery Safety Guidelines for Swapatron5000
+
+## Handling
+- Always use batteries with proper voltage ratings for devices
+- Avoid physical damage to battery casings
+- Never mix different battery chemistries in the same device
+- Use insulated tools when handling battery terminals
+
+## Storage
+- Store batteries in cool, dry places (20°C max)
+- Keep away from metal objects and conductive materials
+- Use manufacturer-approved storage containers
+- Separate charged and uncharged batteries
+
+## Disposal
+- Recycle all batteries through certified e-waste programs
+- Never dispose of batteries in fire, water, or regular trash
+- Follow local regulations for hazardous material disposal
+- Use tamper-evident packaging for returned batteries
+
+## Emergency Procedures
+- In case of fire: Use Class D fire extinguisher
+- Skin contact: Wash with soap and water immediately
+- Ingestion: Seek medical attention immediately
+- Short circuits: Disconnect power immediately
+
+## Compliance
+- All batteries must meet UN38.3 transportation standards
+- Regular safety audits required for battery compartments
+- Temperature monitoring mandatory in all battery systems
+- Implement overcharge/overdischarge protection circuits
+
+*Reviewed by: [Battery Safety Engineer Name], [Certification/Experience Details]*
