@@ -127,6 +127,14 @@ def build_issues():
             f"Swapatron heard this one and is not scared.\n\n**First thoughts:** {first}\n\n"
             "Pile on. What makes this worse than we think? What would fix it? You do not need a solution. "
             f"Spotting the problem earns a point. See [CHALLENGES.md]({BLOB}/CHALLENGES.md)."))
+    
+    # Cut list from chosen design
+    for design, parts, notes in table_rows("hardware/designs/submissions/README.md", "## Selected Design"):
+        items.append(issue(
+            f"Cut List: {design}", ["hardware", "cut-list"],
+            f"**Design:** {design}\n\n**Parts Required:**\n{parts}\n\n**Notes:**\n{notes}\n\n"
+            "This cut list is generated from the selected design. Update this issue if the design changes."
+        ))
 
     # Six doors
     for cells in table_rows("docs/start-here.md", "## The six doors"):
@@ -135,6 +143,14 @@ def build_issues():
         items.append(issue(
             f"Door {door}", ["brief"],
             f"{NOTHING_DECIDED}\n\n**This is the claim thread for this door.** Comment to say what you are taking, "
+    
+    # Cut list from chosen design
+    for design, parts, notes in table_rows("hardware/designs/submissions/README.md", "## Selected Design"):
+        items.append(issue(
+            f"Cut List: {design}", ["hardware", "cut-list"],
+            f"**Design:** {design}\n\n**Parts Required:**\n{parts}\n\n**Notes:**\n{notes}\n\n"
+            "This cut list is generated from the selected design. Update this issue if the design changes."
+        ))
             "so nobody does the same thing twice. More than one person can work on the same thing.\n\n"
             f"**What you do:** {what}\n\n**First 15 minutes:** {LINK_RE.sub(r'\\1', first)}\n\n"
             f"Start here: [start-here.md]({BLOB}/docs/start-here.md). "

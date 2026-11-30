@@ -24,3 +24,9 @@ Drawings that people have turned into files live here, one folder per drawing.
 ```
 
 Nothing here is the chosen design. Every submission is an idea.
+
+## Selected Design
+
+| Design Name | Parts Required | Notes |
+|------------|----------------|-------|
+| Example Design | - Material A (10 units)<br>- Material B (5 units) | This is an example design for demonstration purposes. |
