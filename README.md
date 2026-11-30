@@ -128,3 +128,35 @@ Good. [Tell Swapatron to its face](CHALLENGES.md). Every "this won't work becaus
 ---
 
 *Born out of Indiana IoT and Fishers Founders United, with Mutiny19.*
+# Swapatron5000 Power Budget Analysis
+
+## Power Requirements Calculation
+
+We've implemented a power budget analysis tool to calculate the energy requirements for our system. The calculations are based on the following assumptions:
+
+**Load Assumptions:**
+- Controller (ESP32-class, Wi-Fi on only for upload window): 0.5 W average → 12 Wh/day
+- Sensor (one reading per minute): ~0 W average
+- LED strip (4 hours a night): 1 W → 4 Wh/day
+- **Total about 16 Wh/day**
+
+**Solar Generation (UK December worst case):**
+- December yield: 0.3 kWh per kW of panel per day (0.3 hours of full sun)
+- 20 W panel gives ~6 Wh/day → **10 Wh/day deficit**
+
+**Battery Requirements:**
+- 7 days of autonomy required
+- Calculated battery capacity: 70 Wh
+
+**Recommendations:**
+- Consider a 50 W panel for ~15 Wh/day generation
+- Reduce LED usage to 3 hours/night (12 Wh/day total load)
+- Both options (larger panel + reduced LED usage) recommended for UK climate
+
+To run the power budget analysis, use the `power_budget.py` script:
+
+```bash
+python power_budget.py
+```
+
+For more details, see the [power budget implementation](power_budget.py).
