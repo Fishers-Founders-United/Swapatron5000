@@ -90,7 +90,11 @@ def build_issues():
         items.append(issue(
             title, labels_from(labs),
             f"{NOTHING_DECIDED}\n\nThis is one of the starter jobs for Swapatron5000. "
-            f"Comment to say you would like to take it, or to share a thought.\n\n"
+            f"Use the form below to indicate you're taking it, and later when you've completed it.\n\n"
+            "### Took\n"
+            "- [ ] I'll take this\n"
+            "### Left\n"
+            "- [ ] I've completed this\n\n"
             f"New to GitHub? [Here is how to comment]({BLOB}/docs/have-your-say.md)."))
 
     # Standing and extra issues (second table in the same file)
