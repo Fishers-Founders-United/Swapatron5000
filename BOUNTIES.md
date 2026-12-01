@@ -91,3 +91,8 @@ Know a job that needs doing? Open an [idea](../../issues/new?template=idea.yml) 
 - Add the `bounty` label and put the points in the title, for example "Bounty (2): Design the sign".
 - When you accept the work, add a line to `contributions.csv` with the points. The wall rebuilds itself.
 - Rewards beyond points, such as stickers or names on a plaque on the box, are a good idea if someone offers to fund them. Do not promise them until they exist.
+# Bounties
+
+| Bounty | Points | Type |
+|---|---|---|
+| Bring a friend who makes their first contribution | 1 | idea |
