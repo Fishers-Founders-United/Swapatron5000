@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simple kid‑friendly logo: a smiling sun with a box -->
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sun background -->
+  <circle cx="100" cy="100" r="80" fill="#FFEB3B"/>
+  <!-- Rays -->
+  <g stroke="#FF9800" stroke-width="8">
+    <line x1="100" y1="10" x2="100" y2="30"/>
+    <line x1="100" y1="170" x2="100" y2="190"/>
+    <line x1="10" y1="100" x2="30" y2="100"/>
+    <line x1="170" y1="100" x2="190" y2="100"/>
+    <line x1="30" y1="30" x2="45" y2="45"/>
+    <line x1="155" y1="155" x2="170" y2="170"/>
+    <line x1="30" y1="170" x2="45" y2="155"/>
+    <line x1="155" y1="45" x2="170" y2="30"/>
+  </g>
+  <!-- Box (simple square) -->
+  <rect x="70" y="70" width="60" height="60" fill="#4CAF50" stroke="#388E3C" stroke-width="4"/>
+  <!-- Smiling face on the box -->
+  <circle cx="100" cy="90" r="5" fill="#000"/>
+  <circle cx="115" cy="90" r="5" fill="#000"/>
+  <path d="M90,115 Q100,130 110,115" stroke="#000" stroke-width="3" fill="none"/>
+</svg>
