@@ -40,6 +40,13 @@ PANEL_DERATE = 0.75          # dirt, angle, temperature, ageing
 
 # --- Battery ---------------------------------------------------------------
 AUTONOMY_DAYS = 3            # sunless days the box must ride out
+# Longest stretch below 0 C. In Fishers a cold snap usually comes with clear
+# weather, so the panel keeps making power the pack cannot accept (LiFePO4
+# must not charge below 0 C) while the load keeps drawing. During a snap the
+# only energy available is what was stored before it, so the pack has to
+# cover the longest sub-zero stretch as well as the longest cloudy spell --
+# and the snap is longer.
+COLD_SNAP_DAYS = 5
 BATTERY_NOMINAL_V = 12.8     # LiFePO4 pack voltage
 BATTERY_MAX_DOD = 0.80       # only discharge to 80% depth of discharge
 # Chemistry: LiFePO4 (lithium iron phosphate) -- chosen because it tolerates
@@ -59,10 +66,24 @@ def panel_watts_needed(peak_sun_hours, design_load_wh):
     return design_load_wh / (peak_sun_hours * PANEL_DERATE)
 
 
-def battery_ah_needed(design_load_wh):
-    usable_wh = design_load_wh * AUTONOMY_DAYS
+def battery_sizing(design_load_wh, days):
+    """(usable Wh, stored Wh, Ah at nominal voltage) to ride out `days`
+    days at the design load with no charging."""
+    usable_wh = design_load_wh * days
     stored_wh = usable_wh / BATTERY_MAX_DOD
     return usable_wh, stored_wh, stored_wh / BATTERY_NOMINAL_V
+
+
+def check_worked_example():
+    """Pin the worked example so a bad edit to the constants fails loudly
+    instead of silently changing the recommendation."""
+    raw = daily_load_wh()
+    design = raw * LOSS_FACTOR
+    assert abs(raw - 13.8) < 0.05, raw
+    assert abs(design - 16.56) < 0.05, design
+    assert abs(panel_watts_needed(PEAK_SUN_HOURS_WORST, design) - 11.0) < 0.1
+    _usable, _stored, ah = battery_sizing(design, AUTONOMY_DAYS)
+    assert abs(ah - 4.85) < 0.05, ah
 
 
 def main():
@@ -84,14 +105,22 @@ def main():
     print(f"  Summer ({PEAK_SUN_HOURS_BEST} peak sun hours): a 20 W panel makes about "
           f"{20 * PEAK_SUN_HOURS_BEST * PANEL_DERATE:.0f} Wh/day, well over the load.\n")
 
-    usable, stored, ah = battery_ah_needed(design)
     print("Battery (LiFePO4, 12.8 V):")
-    print(f"  {AUTONOMY_DAYS} sunless days need {usable:.0f} Wh usable; "
-          f"at {int(BATTERY_MAX_DOD * 100)}% max depth of discharge that is "
-          f"{stored:.0f} Wh stored, i.e. {ah:.1f} Ah.")
-    print("  Fit a 12.8 V 7 Ah LiFePO4 pack (about 90 Wh) for margin, with a "
+    cases = [
+        (f"{AUTONOMY_DAYS} sunless days", battery_sizing(design, AUTONOMY_DAYS)),
+        (f"{COLD_SNAP_DAYS} days below 0 C (panel makes power the pack "
+         f"cannot accept)", battery_sizing(design, COLD_SNAP_DAYS)),
+    ]
+    for label, (usable, stored, ah) in cases:
+        print(f"  {label}: {usable:.0f} Wh usable; at "
+              f"{int(BATTERY_MAX_DOD * 100)}% max depth of discharge that is "
+              f"{stored:.0f} Wh stored, i.e. {ah:.1f} Ah.")
+    driving = max(cases, key=lambda case: case[1][2])
+    print(f"  The {driving[0]} case drives the pack size.")
+    print("  Fit a 12.8 V 10 Ah LiFePO4 pack (about 128 Wh) for margin, with a "
           "charge controller that cuts charging below 0 C.")
 
 
 if __name__ == "__main__":
+    check_worked_example()
     main()
