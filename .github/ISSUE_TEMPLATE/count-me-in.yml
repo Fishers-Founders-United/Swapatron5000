@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        You can start contributing right now, with no gates. This form is just for people who want to hear about the first meetup. It is proposed for a Wednesday evening, January 13, 2027, online on the Mutiny19 Discord. The time is not set, and nothing is confirmed. This form just says "I would like to hear when it is." Everything here is public, so please do not post your address, phone number, or email.
+        You can start contributing right now, with no gates. This form is just for people who want to hear about the first meetup. The date and place are TBD. This form just says "I would like to hear when it is." Everything here is public, so please do not post your address, phone number, or email.
   - type: checkboxes
     id: who
     attributes:
@@ -33,9 +33,9 @@ body:
     attributes:
       label: How would you like to join the first meetup?
       options:
-        - "Online, on Discord"
-        - "Online, but not on Discord"
-        - "In person, in Fishers, if there is a way"
+        - "In person, in Fishers"
+        - "Online"
+        - "Either one"
         - "I do not know yet"
     validations:
       required: true

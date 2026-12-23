@@ -1,6 +1,6 @@
 # Maintenance schedule (proposal)
 
-> **Nothing here is decided.** This is a draft for comment. The schedule starts when the box opens, proposed for Saturday, June 5, 2027.
+> **Nothing here is decided.** This is a draft for comment. The schedule starts when the box opens, proposed for T+20 weeks. T is the first meetup, and its date is TBD.
 
 A swap box only works if someone looks after it. This page is the plan for that, and the place to sign up.
 
@@ -50,12 +50,12 @@ Each line is one week. Stewards take turns.
 
 | Week starting | Steward (GitHub username) | Done? |
 |---|---|---|
-| Sat Jun 5, 2027 | Open | |
-| Sat Jun 12, 2027 (monthly and seasonal) | Open | |
-| Sat Jun 19, 2027 | Open | |
-| Sat Jun 26, 2027 | Open | |
-| Sat Jul 3, 2027 | Open | |
-| Sat Jul 10, 2027 | Open | |
+| T+20 weeks | Open | |
+| T+21 weeks (monthly and seasonal) | Open | |
+| T+22 weeks | Open | |
+| T+23 weeks | Open | |
+| T+24 weeks | Open | |
+| T+25 weeks | Open | |
 
 ### How to take a week
 

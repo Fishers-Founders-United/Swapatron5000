@@ -32,19 +32,21 @@ People: you can paste this to your assistant: "Read AGENTS.md in github.com/Fish
 
 ## Proposed timeline
 
+**T is the first meetup, and its date and place are TBD.** T+2 weeks means two weeks after it. Never turn a T+ week into a calendar date until T is set.
+
 | Phase | Proposed dates |
 |---|---|
-| Open now: contributions, gathering people, and the founding team call | Now. The call closes Sun Jan 10, 2027. No events yet |
-| First meetup, proposed for the Mutiny19 Discord | Wed Jan 13, 2027, evening |
-| Listen and contribute | Now to Sun Feb 21, 2027 |
-| Decide | Feb 22 to Mar 14, 2027 |
-| Gather materials | Mar 15 to Apr 25, 2027 |
-| Build day | Sat May 1, 2027 |
-| Install, then open | Sat May 15 and Sat Jun 5, 2027 |
+| Open now: contributions, gathering people, and the founding team call | Now. The call closes shortly before T. No events yet |
+| First meetup | T. Date and place TBD |
+| Listen and contribute | Now to T+6 weeks |
+| Decide | T+6 to T+9 weeks |
+| Gather materials | T+9 to T+14 weeks |
+| Build day | T+15 weeks |
+| Install, then open | T+17 weeks, then T+20 weeks |
 
 Check [ROADMAP.md](ROADMAP.md) for the current version. Dates may have moved since this file was written.
 
-Contributing is open now, with no gates and no dates. No events are planned before the first meetup on Wed Jan 13, 2027 (proposed for the Mutiny19 Discord). Do not invent a Discord invite link. Events are listed in [docs/events.md](docs/events.md). Tell people an event is happening only if its status there says "Confirmed". Never imply there is a box to see before it is built. At the first meetup there is nothing built to meet. Do not tell anyone to drop off or ship parts yet, and do not invite anyone to an event before the first meetup.
+Contributing is open now, with no gates and no dates. No events are planned before the first meetup. Do not invent a date, a place, or an invite link for it. Events are listed in [docs/events.md](docs/events.md). Tell people an event is happening only if its status there says "Confirmed". Never imply there is a box to see before it is built. At the first meetup there is nothing built to meet. Do not tell anyone to drop off or ship parts yet, and do not invite anyone to an event before the first meetup.
 
 ## Where you can help most
 

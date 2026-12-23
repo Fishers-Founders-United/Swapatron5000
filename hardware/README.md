@@ -52,4 +52,4 @@ These are waiting for someone to pick them up.
 
 ## How a design gets picked
 
-Sketches are open now, until Sunday, February 21, 2027. Between February 22 and March 14, the maintainers and the site host propose one design, or a mix of several, explain why, and take final comments. The chosen design becomes the cut list and the wishlist. See the [timeline](../ROADMAP.md).
+Sketches are open now, until six weeks after the first meetup (date TBD). In the three weeks after that, the maintainers and the site host propose one design, or a mix of several, explain why, and take final comments. The chosen design becomes the cut list and the wishlist. See the [timeline](../ROADMAP.md).

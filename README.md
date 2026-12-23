@@ -6,7 +6,7 @@
 
 Meet Swapatron. It is a box. It eats spare electronics parts, and it gives them to whoever needs them next.
 
-> **Nothing is decided yet.** Swapatron has not hatched. Its shape, its rules, its name, and its dates are all open. **You can start contributing right now. Nothing holds it back.** We are also gathering people, and the first meetup is proposed for a Wednesday evening, **January 13, 2027**, online on the Mutiny19 Discord. [Start here](docs/start-here.md), [count yourself in](../../issues/new?template=count-me-in.yml), or [join the founding team call](docs/founding-team.md).
+> **Nothing is decided yet.** Swapatron has not hatched. Its shape, its rules, its name, and its dates are all open. **You can start contributing right now. Nothing holds it back.** We are also gathering people, and the date and place of the first meetup are **TBD**. [Start here](docs/start-here.md), [count yourself in](../../issues/new?template=count-me-in.yml), or [join the founding team call](docs/founding-team.md).
 
 ## The idea
 
@@ -76,19 +76,21 @@ See everyone on the [Contributors Wall](CONTRIBUTORS.md), and [how to get your n
 
 ## The proposed timeline
 
+**T is the first meetup. Its date and place are TBD.** "T+2 weeks" means two weeks after it.
+
 | When | What |
 |---|---|
-| Now to Feb 21, 2027 | **Open now.** [Start contributing](docs/start-here.md), [count yourself in](../../issues/new?template=count-me-in.yml), and the [founding team](docs/founding-team.md) call is open. No events until the first meetup |
-| Wed Jan 13, 2027 | **Meet Swapatron**, the first meetup, on the Mutiny19 Discord, on a Wednesday evening. Nothing is built yet, so come meet the idea and the people. The founding team kickoff and the start of listening |
-| Sat Jan 30, 2027 | **Draw Swapatron**, a sketch day for all ages |
-| Thu Feb 18, 2027 | **"This won't work because..." night**. Listening closes Sun Feb 21 |
-| Feb 22 to Mar 14, 2027 | Decide, in the open. **Decision night** on Thu Mar 4 |
-| Mar 15 to Apr 25, 2027 | Gather materials. **Feed Swapatron** parts drive on Sat Apr 10 |
-| Sat May 1, 2027 | **Build day**, indoors at the lab |
-| Sat May 15, 2027 | **Install day** |
-| Sat Jun 5, 2027 | **Hatching day.** Swapatron opens, with food trucks, a celebration, and a technology petting zoo |
+| Now to T+6 weeks | **Open now.** [Start contributing](docs/start-here.md), [count yourself in](../../issues/new?template=count-me-in.yml), and the [founding team](docs/founding-team.md) call is open. No events until the first meetup |
+| **T (TBD)** | **Meet Swapatron**, the first meetup. Nothing is built yet, so come meet the idea and the people. The founding team kickoff and the start of listening |
+| T+2 weeks | **Draw Swapatron**, a sketch day for all ages |
+| T+5 weeks | **"This won't work because..." night**. Listening closes at T+6 weeks |
+| T+6 to T+9 weeks | Decide, in the open. **Decision night** at T+7 weeks |
+| T+9 to T+14 weeks | Gather materials. **Feed Swapatron** parts drive at T+12 weeks |
+| T+15 weeks | **Build day**, indoors at the lab |
+| T+17 weeks | **Install day** |
+| T+20 weeks | **Hatching day.** Swapatron opens, with food trucks, a celebration, and a technology petting zoo |
 
-Every date is a proposal, and none is confirmed with the lab yet. [Events in detail](docs/events.md) and the [full timeline](ROADMAP.md).
+Every step is a proposal, and none is confirmed with the lab yet. [Events in detail](docs/events.md) and the [full timeline](ROADMAP.md).
 
 ## Think it won't work?
 

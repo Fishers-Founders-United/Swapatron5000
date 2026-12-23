@@ -10,11 +10,13 @@ The founding team is a small group of volunteers who each look after one part of
 
 ## The dates (proposed)
 
+**T is the first meetup.** Its date and place are TBD.
+
 | When | What |
 |---|---|
 | Now | The call is open. Applications and replies happen in writing, in the open, on GitHub. No meetings before the first meetup. The rest of the project is open to contribute to now |
-| Sun Jan 10, 2027 | The call closes, and the founding team is named |
-| Wed Jan 13, 2027, evening | **Meet Swapatron: the first meetup and the founding team kickoff.** Proposed to be virtual, on the Mutiny19 Discord. The official start of the work. Time to be set |
+| Shortly before T | The call closes, and the founding team is named |
+| T (TBD) | **Meet Swapatron: the first meetup and the founding team kickoff.** The official start of the work. Date and place TBD |
 
 Late applicants are still welcome, but may miss the first group. The team is named in the open, with its reasons.
 
@@ -51,7 +53,7 @@ The time asks are our guesses, not promises. Most people take one role. Two peop
 3. Do what you said you would do, or say early that you can not
 4. Work in the open, so others can see and join in
 5. Agree the work is share-alike. See [LICENSE.md](../LICENSE.md)
-6. Step aside gracefully when your time is up. Every role is reviewed at the 90 day check-up on Sat Sep 11, 2027
+6. Step aside gracefully when your time is up. Every role is reviewed at the 90 day check-up at T+34 weeks (34 weeks after the first meetup)
 
 ## How to apply
 

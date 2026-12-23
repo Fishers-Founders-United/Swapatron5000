@@ -14,7 +14,7 @@
 | Role | Who |
 |---|---|
 | Maintainers | To be named (minimum two) |
-| Founding team | To be named by Sun Jan 10, 2027 (proposed). See [founding-team.md](docs/founding-team.md) |
+| Founding team | To be named shortly before the first meetup, date TBD (proposed). See [founding-team.md](docs/founding-team.md) |
 | Site steward, box 1 (HQ) | To be named |
 | Site host, box 1 | Indiana IoT Lab (approval in progress) |
 
@@ -36,4 +36,4 @@ The project uses share-alike licenses, so anyone can build and improve a Swapatr
 - Software: AGPL-3.0-or-later
 - Documentation and artwork: CC-BY-SA-4.0
 
-These are in effect now and open for comment until March 14, 2027. Changing a license later needs the agreement of everyone whose work it covers, so comment early.
+These are in effect now and open for comment until nine weeks after the first meetup (date TBD). Changing a license later needs the agreement of everyone whose work it covers, so comment early.

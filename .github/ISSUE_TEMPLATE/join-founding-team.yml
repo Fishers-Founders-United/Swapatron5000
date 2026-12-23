@@ -64,8 +64,8 @@ body:
   - type: dropdown
     id: evening
     attributes:
-      label: Can you come to the kickoff on a Wednesday evening in January?
-      description: Proposed for Wed Jan 13, 2027. The time and place are not confirmed.
+      label: Do you hope to come to the kickoff? (date and place TBD)
+      description: The date and place are TBD. This just tells us if you hope to come.
       options:
         - "Yes"
         - "Probably"

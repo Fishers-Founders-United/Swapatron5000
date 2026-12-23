@@ -40,8 +40,8 @@ A free GitHub account. Go to github.com and tap **Sign up**. You need an email a
 ## What happens to my comment?
 
 - A maintainer reads every one.
-- When the listening phase closes on February 21, 2027, maintainers post a summary of what people said and a proposed answer for each question.
-- You then get until March 14 to object or suggest changes.
+- When the listening phase closes, six weeks after the first meetup (date TBD), maintainers post a summary of what people said and a proposed answer for each question.
+- You then get about two weeks to object or suggest changes.
 - Final decisions and the reasons are written in [DECISIONS.md](../DECISIONS.md).
 
 ## Rather talk to a person?

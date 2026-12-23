@@ -20,7 +20,7 @@ A group of us in Fishers are planning a free swap box for electronics parts, and
 
 > We're planning the IoT Swapatron 5000: a free swap box for electronics parts in Fishers, Indiana. Take a part. Build something. Pass it on.
 >
-> Nothing is decided yet. The design, the rules, even the name are open. Ideas are welcome right now, until February 21.
+> Nothing is decided yet. The design, the rules, even the name are open. Ideas are welcome right now.
 >
 > Have a look and tell us what you think: https://fishers-founders-united.github.io/Swapatron5000/
 
@@ -43,8 +43,8 @@ fishers-founders-united.github.io/Swapatron5000
 ## Please keep these true when you share
 
 - **Say "planning" or "proposed".** The box is not built, and the site is not approved yet.
-- **Contributing is open now.** There are no gates and no dates. But no events are planned before Wed Jan 13, 2027, so never invite anyone to an event or to the lab, or ask for parts to be dropped off, before the lab confirms.
-- **The first meetup has nothing built to see.** Say so. People should come to meet the idea and the people, not to look at a box. It is proposed to be online, on the Mutiny19 Discord. Do not share an invite link until a maintainer adds it to [events.md](events.md).
+- **Contributing is open now.** There are no gates and no dates. But no events are planned before the first meetup, and its date is TBD, so never invite anyone to an event or to the lab, or ask for parts to be dropped off, before the lab confirms.
+- **The first meetup has nothing built to see.** Say so. People should come to meet the idea and the people, not to look at a box. The date and place are TBD. Do not share either until a maintainer adds it to [events.md](events.md).
 - **Do not promise dates.** The dates are proposals. Only promote an event once [events.md](events.md) says it is confirmed.
 - **Say it is not only Fishers.** Box one is in Fishers. Any town can hatch its own. See [your-swapatron.md](your-swapatron.md).
 - **"Born out of" is not "approved by".** The project was born out of Indiana IoT and Fishers Founders United, with Mutiny19. Do not say the lab or anyone else has approved or endorsed it until they have.
@@ -58,7 +58,7 @@ A short checklist for the maintainers. Announce in this order.
 - [ ] The lab has agreed to the project being announced with its name attached
 - [ ] The "Set up labels and issues" workflow has been run (Actions tab), so every button lands on a real issue
 - [ ] The repository About line, topics, and social preview image are set (see below)
-- [ ] The Mutiny19 Discord invite link is in [events.md](events.md), and the first meetup time is set
+- [ ] The date, time, and place of the first meetup are set, and are in [events.md](events.md)
 - [ ] Two maintainers are named in [GOVERNANCE.md](../GOVERNANCE.md), or the interim maintainer is stated
 - [ ] A private way to report conduct problems exists, and [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) names it
 - [ ] Someone who works with kids has had a look at [Decision 18](../DECISIONS.md)
@@ -81,7 +81,7 @@ Only post these once the lab has agreed to be named, and keep them true. Roles, 
 
 **For makers and IoT people**
 
-> We're putting together the founding team for a free outdoor electronics parts swap box in Fishers, Indiana. Box one is the HQ model and the test bed for the whole idea. Twelve small roles, from electronics and software to community and safety. A couple of hours a week. Kickoff is proposed for a Wednesday evening in January. Details and the form: https://fishers-founders-united.github.io/Swapatron5000/
+> We're putting together the founding team for a free outdoor electronics parts swap box in Fishers, Indiana. Box one is the HQ model and the test bed for the whole idea. Twelve small roles, from electronics and software to community and safety. A couple of hours a week. The kickoff date is TBD. Details and the form: https://fishers-founders-united.github.io/Swapatron5000/
 
 **For teachers, scout leaders, and youth groups**
 
@@ -93,8 +93,8 @@ Only post these once the lab has agreed to be named, and keep them true. Roles, 
 
 ## Gathering people before the first meetup
 
-Between now and Wed Jan 13, 2027, use these. They invite people to start contributing, or to count themselves in for the first meetup.
+Until the first meetup, use these. They invite people to start contributing, or to count themselves in for the first meetup.
 
-> A group of us in Fishers, Indiana is gathering people for a free electronics parts swap box, and a first meetup on a Wednesday evening in January. There is no box yet, and nothing is decided. You can start contributing today, or count yourself in for the first meetup: https://fishers-founders-united.github.io/Swapatron5000/
+> A group of us in Fishers, Indiana is gathering people for a free electronics parts swap box, and a first meetup, date TBD. There is no box yet, and nothing is decided. You can start contributing today, or count yourself in for the first meetup: https://fishers-founders-united.github.io/Swapatron5000/
 
-> Looking for people who like to build, teach, tinker, or just poke at gadgets. Count yourself in for the first meetup (online, on the Mutiny19 Discord, to be set): https://fishers-founders-united.github.io/Swapatron5000/
+> Looking for people who like to build, teach, tinker, or just poke at gadgets. Count yourself in for the first meetup (date and place TBD): https://fishers-founders-united.github.io/Swapatron5000/
