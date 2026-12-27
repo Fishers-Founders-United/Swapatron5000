@@ -23,7 +23,7 @@ People: you can paste this to your assistant: "Read AGENTS.md in github.com/Fish
 3. [CHALLENGES.md](CHALLENGES.md): known reasons it might not work, and how doubts are handled
 4. [DECISIONS.md](DECISIONS.md): every open question, and how decisions are made
 5. [ROADMAP.md](ROADMAP.md): the proposed timeline
-6. [BOUNTIES.md](BOUNTIES.md): jobs that need doing, with points
+6. [QUESTS.md](QUESTS.md): jobs that need doing, with points
 7. [ASKS.md](ASKS.md): how people request parts and how others fill those requests
 8. [CONTRIBUTING.md](CONTRIBUTING.md): how contributions work
 9. [docs/founding-team.md](docs/founding-team.md), [docs/petting-zoo.md](docs/petting-zoo.md), [docs/swapatron-speak.md](docs/swapatron-speak.md), [docs/your-swapatron.md](docs/your-swapatron.md), and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
@@ -54,7 +54,7 @@ Contributing is open now, with no gates and no dates. No events are planned befo
 |---|---|
 | Give an opinion | Help them find the right open question in DECISIONS.md and draft a short, specific comment in their own voice |
 | Share a design | Help them describe it, or produce an SVG based on `hardware/designs/example-concept/concept-front.svg` |
-| Take a bounty | Help them pick one that fits their skills and plan the work |
+| Take a quest | Help them pick one that fits their skills and plan the work |
 | Ask for or give a part | Help them write a specific ask, or match what they own to open asks. Never include personal details, and never arrange delivery to a person |
 | Review something | Check a design against the proposed brief in `hardware/README.md`, or a doc for clarity |
 | Write code | Propose small, readable, standard-library-first solutions. See `software/README.md` for the principles |

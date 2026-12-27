@@ -8,7 +8,7 @@ It reads the tables in the docs, so the docs stay the source of truth:
   docs/starter-issues.md  ->  starter and standing issues
   DECISIONS.md            ->  one decision issue per open question
   CHALLENGES.md           ->  one challenge issue per row
-  BOUNTIES.md             ->  one bounty issue per row
+  QUESTS.md               ->  one quest issue per row
 
 Needs the GitHub CLI (`gh`) and a token in GH_TOKEN. Use --dry-run to only print.
 """
@@ -25,11 +25,12 @@ BLOB = f"https://github.com/{REPO}/blob/main"
 DRY = "--dry-run" in sys.argv
 
 LINK_RE = re.compile(r"\[([^\]]+)\]\([^)]*\)")
+LINK_TEXT = r"\1"  # keeps a link's words and drops its address
 NOTHING_DECIDED = "> **Nothing is decided yet.** This is a proposal. Comment below and help shape it."
 
 LABELS = {
     "ask": ("1D76DB", "Someone is asking for a part"),
-    "bounty": ("FBCA04", "A job with points attached"),
+    "quest": ("FBCA04", "A job with points attached"),
     "decision": ("5319E7", "An open question that will be decided in the open"),
     "challenge": ("D93F0B", "A known problem Swapatron needs help with"),
     "event": ("0E8A16", "An event, online or in person. Thumbs up if you are coming"),
@@ -97,7 +98,7 @@ def build_issues():
     text = (ROOT / "docs/starter-issues.md").read_text(encoding="utf-8")
     extra = table_rows("docs/starter-issues.md", "Also create:")
     for title, labs in extra:
-        if title.startswith("One issue per bounty") or title.startswith("Confirm with the lab"):
+        if title.startswith("One issue per quest") or title.startswith("Confirm with the lab"):
             continue
         if any(i["title"] == title for i in items):
             continue
@@ -115,7 +116,7 @@ def build_issues():
         items.append(issue(
             f"Decision {num}: {question}", ["decision"],
             f"{NOTHING_DECIDED}\n\n**Question {num} in [DECISIONS.md]({BLOB}/DECISIONS.md):** {question}\n\n"
-            f"**Status:** {LINK_RE.sub(r'\\1', status)}\n\n"
+            f"**Status:** {LINK_RE.sub(LINK_TEXT, status)}\n\n"
             "Comments are open now, and until six weeks after the first meetup (date TBD). Maintainers post a proposed answer "
             "the week after that, and final comments close two weeks later. Tell us what you think, "
             "even if it is just a thumbs up or a thumbs down on the question."))
@@ -136,7 +137,7 @@ def build_issues():
             f"Door {door}", ["brief"],
             f"{NOTHING_DECIDED}\n\n**This is the claim thread for this door.** Comment to say what you are taking, "
             "so nobody does the same thing twice. More than one person can work on the same thing.\n\n"
-            f"**What you do:** {what}\n\n**First 15 minutes:** {LINK_RE.sub(r'\\1', first)}\n\n"
+            f"**What you do:** {what}\n\n**First 15 minutes:** {LINK_RE.sub(LINK_TEXT, first)}\n\n"
             f"Start here: [start-here.md]({BLOB}/docs/start-here.md). "
             f"Or [start a brief](https://github.com/{REPO}/issues/new?template=start-a-brief.yml)."))
 
@@ -164,14 +165,14 @@ def build_issues():
             "Please do not post an address, phone number, or email. Applicants must be 18 or older. "
             f"Details: [founding-team.md]({BLOB}/docs/founding-team.md)."))
 
-    # Bounties
-    for job, points, kind in table_rows("BOUNTIES.md", "| Bounty | Points | Type |"):
+    # Quests
+    for job, points, kind in table_rows("QUESTS.md", "| Quest | Points | Type |"):
         items.append(issue(
-            f"Bounty ({points}): {LINK_RE.sub(r'\\1', job)}", ["bounty"],
-            f"**Worth {points} point{'s' if points != '1' else ''}.** Type: {kind}.\n\n"
+            f"Quest ({points}): {LINK_RE.sub(LINK_TEXT, job)}", ["quest"],
+            f"**Worth {points} point{'s' if points != '1' else ''}.** Type: {kind}. Points are for fun, no cash or crypto.\n\n"
             "To take it, comment \"I'll take this\". Nobody has to ask permission, and more than one person "
-            "can work on the same bounty. When you are done, link your work here. A maintainer adds you to "
-            f"the Contributors Wall.\n\nHow points work: [BOUNTIES.md]({BLOB}/BOUNTIES.md)."))
+            "can work on the same quest. When you are done, link your work here. A maintainer adds you to "
+            f"the Contributors Wall.\n\nHow points work: [QUESTS.md]({BLOB}/QUESTS.md)."))
     return items
 
 

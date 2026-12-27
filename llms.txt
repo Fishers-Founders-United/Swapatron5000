@@ -17,7 +17,7 @@ The full briefing for AI assistants is AGENTS.md in the repository. Read it befo
 - [CHALLENGES.md](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/CHALLENGES.md): known reasons it might not work. Doubts are treated as challenges to overcome
 - [ASKS.md](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/ASKS.md): how people request parts and how others fill requests
 - [VISION.md](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/VISION.md): the long-term dream, not a plan
-- [BOUNTIES.md](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/BOUNTIES.md): jobs with points attached
+- [QUESTS.md](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/QUESTS.md): jobs with points attached
 - [Start here: six open doors](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/docs/start-here.md): the ways to start contributing now
 - [Point your AI at the project](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/docs/ai-contribute.md): prompts for each door
 - [IoT integrations](https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/integrations/README.md): camera, inventory, solar, safety, security, discovery

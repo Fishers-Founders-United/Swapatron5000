@@ -9,7 +9,7 @@ Swapatron has excellent hearing, but it can only fix what it is told directly. A
 1. **Every "this won't work because ___" is welcome here.** The blunter and more specific, the better.
 2. **It will be received as a challenge to overcome, not a reason to scrap the project.** That is the rule for everyone, including the people who started this.
 3. **You do not have to bring a solution.** Spotting the problem is a contribution, and it earns a point on the [Contributors Wall](CONTRIBUTORS.md).
-4. **If you can solve one, even better.** Solved challenges earn bounty points. See [BOUNTIES.md](BOUNTIES.md).
+4. **If you can solve one, even better.** Solved challenges earn quest points. See [QUESTS.md](QUESTS.md).
 
 [**Tell Swapatron why it won't work**](../../issues/new?template=wont-work.yml)
 
@@ -42,7 +42,7 @@ See one that is wrong, or missing? [Add yours](../../issues/new?template=wont-wo
 1. It gets the `challenge` label and a thank you.
 2. People pile on with ideas, experience, and "we tried that once" stories.
 3. If it needs a decision, it goes into [DECISIONS.md](DECISIONS.md).
-4. If it needs work, it becomes a [bounty](BOUNTIES.md).
+4. If it needs work, it becomes a [quest](QUESTS.md).
 5. If it turns out to be a real reason to change the plan, the plan changes. That is the point of asking.
 
 ## The ground rules

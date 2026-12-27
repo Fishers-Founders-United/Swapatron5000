@@ -161,7 +161,7 @@ def render_wall(rows):
         "Swapatron. Thank you.",
         "",
         "This page is built automatically from `contributions.csv`. "
-        "Do not edit it by hand. See [BOUNTIES.md](BOUNTIES.md) for how "
+        "Do not edit it by hand. See [QUESTS.md](QUESTS.md) for how "
         "points, levels, and badges work.",
         "",
     ]
@@ -258,7 +258,7 @@ def render_readme_block(rows):
     out += [
         "",
         "See everyone on the [Contributors Wall](CONTRIBUTORS.md), and "
-        "[how to get your name here](BOUNTIES.md).",
+        "[how to get your name here](QUESTS.md).",
     ]
     return "\n".join(out)
 
@@ -309,7 +309,7 @@ def render_page_block(rows):
             )
         out.append(f"{pad}</ul>")
     out.append(
-        f'{pad}<a class="btn alt" href="{REPO_URL}/blob/main/BOUNTIES.md">'
+        f'{pad}<a class="btn alt" href="{REPO_URL}/blob/main/QUESTS.md">'
         f"Get your name here</a>"
     )
     return "\n".join(out)

@@ -68,7 +68,7 @@ These are proposals. See [Decision 18](../DECISIONS.md).
 
 ## Want to host or help at one?
 
-Open an [idea](../../../issues/new?template=idea.yml) with the title "Event: " and say which one. Running an event earns bounty points. See [BOUNTIES.md](../BOUNTIES.md).
+Open an [idea](../../../issues/new?template=idea.yml) with the title "Event: " and say which one. Running an event earns quest points. See [QUESTS.md](../QUESTS.md).
 
 ## For maintainers
 
@@ -88,4 +88,4 @@ The plan is a celebration with food trucks when Swapatron opens. It is a plan, n
 - A rain plan, because it is April in Indiana
 - Who thanks the people on the [Contributors Wall](../CONTRIBUTORS.md), by name, out loud
 
-Want to run it? Take the hatching day bounty on [the bounty board](../BOUNTIES.md).
+Want to run it? Take the hatching day quest on [the quest board](../QUESTS.md).

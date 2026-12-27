@@ -33,7 +33,7 @@ Not every habitat will happen. Which ones exist depends on who lends a critter a
 ## Be a keeper, or lend a critter
 
 - **Lend a critter.** Bring a gadget you built or own and show it off. You stay with it the whole time. [Lend a critter](../../../issues/new?template=lend-a-critter.yml).
-- **Keep a habitat.** Run one table for a stretch of the day. Take the "zookeeper" bounty on the [bounty board](../BOUNTIES.md).
+- **Keep a habitat.** Run one table for a stretch of the day. Take the "zookeeper" quest on the [quest board](../QUESTS.md).
 - **Run the whole zoo.** Take the "technology petting zoo" role on the [founding team](founding-team.md).
 
 ## The pet-gently rules (proposed)

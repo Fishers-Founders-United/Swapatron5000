@@ -51,7 +51,7 @@ You do not need to code. Everything here works on a phone. Never used GitHub? [T
 | Share an idea | [Open an idea](../../issues/new?template=idea.yml) |
 | Give a part or supply | Check the [wishlist](bom/BOM.csv), then [pledge it](../../issues/new?template=pledge-a-part.yml) |
 | Ask for a part I need | [Ask for a part](../../issues/new?template=ask-for-a-part.yml) |
-| Take on a job | Pick one from the [bounty board](BOUNTIES.md) |
+| Take on a job | Pick one from the [quest board](QUESTS.md) |
 | Say why it won't work | [Tell Swapatron to its face](CHALLENGES.md). Every doubt is treated as a challenge to overcome |
 | Count me in for the first meetup | [Count yourself in](../../issues/new?template=count-me-in.yml). It takes a minute and needs no GitHub skills |
 | Join the founding team | Read [the roles](docs/founding-team.md), then [apply](../../issues/new?template=join-founding-team.yml) |
@@ -61,17 +61,22 @@ You do not need to code. Everything here works on a phone. Never used GitHub? [T
 <!-- WALL:START -->
 ## Swapatron's favorite humans
 
-Nobody has fed Swapatron yet, so it is imagining who will. Each spot below is replaced by a real person as soon as someone earns it.
+These people made Swapatron real. Thank you, loudly.
 
 | # | Who | Points |
 |---|---|---|
-| 1 | *Waiting for:* **The Drawer Emptier.** Has a drawer full of spare dev boards and a guilty conscience. | ? |
-| 2 | *Waiting for:* **The Doodler.** Draws a box on a napkin and changes everything. | ? |
+| 1 | <img src="https://github.com/logicwormNS.png?size=48" width="24" height="24" alt=""> **[@logicwormNS](https://github.com/logicwormNS)** (Spark) | 1 |
+| 2 | <img src="https://github.com/starlight333.png?size=48" width="24" height="24" alt=""> **[@starlight333](https://github.com/starlight333)** (Spark) | 1 |
 | 3 | *Waiting for:* **The Skeptic.** Says "this won't work because..." and is right, which is why it ends up working. | ? |
 | 4 | *Waiting for:* **The First-Timer.** Has never touched GitHub or a soldering iron, and shows up anyway. | ? |
 | 5 | *Waiting for:* **The Keeper.** Checks on Swapatron every week and expects no applause. Gets applause. | ? |
 
-See everyone on the [Contributors Wall](CONTRIBUTORS.md), and [how to get your name here](BOUNTIES.md).
+**Latest thank-yous**
+
+- Thank you [@starlight333](https://github.com/starlight333) for keeping the timeline dates on one line
+- Thank you [@logicwormNS](https://github.com/logicwormNS) for suggesting a standard storage bin with its size and a store link
+
+See everyone on the [Contributors Wall](CONTRIBUTORS.md), and [how to get your name here](QUESTS.md).
 <!-- WALL:END -->
 
 ## The proposed timeline
@@ -115,7 +120,7 @@ Good. [Tell Swapatron to its face](CHALLENGES.md). Every "this won't work becaus
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Draft code of conduct, including rules for kids |
 | [docs/your-swapatron.md](docs/your-swapatron.md) | Hatch a Swapatron in your own town |
 | [docs/events.md](docs/events.md) | Launch dates and events. No events before the first meetup |
-| [BOUNTIES.md](BOUNTIES.md) | Jobs with points, levels, and badges |
+| [QUESTS.md](QUESTS.md) | Jobs with points, levels, and badges |
 | [ASKS.md](ASKS.md) | Ask for a part, or fill someone else's ask |
 | [bom/](bom/README.md) | The draft wishlist of materials |
 | [hardware/](hardware/README.md), [electronics/](electronics/README.md), [software/](software/README.md), [ux/](ux/README.md) | The four teams and their open questions |

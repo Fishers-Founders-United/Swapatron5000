@@ -23,11 +23,11 @@ Everyone follows the draft [code of conduct](CODE_OF_CONDUCT.md).
 - **Improve the docs.** If something confused you, fixing it is a great first pull request.
 - **Help on site.** Build days and the weekly check rota are listed in [docs/maintenance.md](docs/maintenance.md).
 
-## Points, bounties, and the Contributors Wall
+## Points, quests, and the Contributors Wall
 
-Every contribution earns a line in `contributions.csv`. That one file builds the [Contributors Wall](CONTRIBUTORS.md) and the "favorite humans" top five on the README and the web page, automatically. Jobs with points attached are listed on the [bounty board](BOUNTIES.md).
+Every contribution earns a line in `contributions.csv`. That one file builds the [Contributors Wall](CONTRIBUTORS.md) and the "favorite humans" top five on the README and the web page, automatically. Jobs with points attached are listed on the [quest board](QUESTS.md).
 
-Maintainers add the line when a part is received, a bounty is accepted, a pull request is merged, or a box check is logged:
+Maintainers add the line when a part is received, a quest is accepted, a pull request is merged, or a box check is logged:
 
 ```
 date,username,type,description,points
@@ -42,7 +42,7 @@ Types: `part`, `build`, `code`, `docs`, `upkeep`, `idea`. Points: 1, 2, 3, or 5.
 | Label | Meaning |
 |---|---|
 | `good first issue` | Small, well described, good for newcomers and kids |
-| `bounty` | A job with points attached. See [BOUNTIES.md](BOUNTIES.md) |
+| `quest` | A job with points attached. See [QUESTS.md](QUESTS.md) |
 | `ask` | Someone needs a part. See [ASKS.md](ASKS.md) |
 | `challenge` | A reason it might not work. See [CHALLENGES.md](CHALLENGES.md) |
 | `event` | An event, online or in person. See [docs/events.md](docs/events.md) |

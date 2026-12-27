@@ -1,6 +1,6 @@
 # Starter issues
 
-Maintainers: you do not need to create these by hand. Open the **Actions** tab, choose **Set up labels and issues**, and press **Run workflow**. Leave "dry run" ticked the first time to preview the list, then run it again with the box unticked. It is safe to run twice, because existing issues are skipped. The script is `scripts/bootstrap.py`, and it reads the tables below and in `DECISIONS.md`, `CHALLENGES.md`, and `BOUNTIES.md`.
+Maintainers: you do not need to create these by hand. Open the **Actions** tab, choose **Set up labels and issues**, and press **Run workflow**. Leave "dry run" ticked the first time to preview the list, then run it again with the box unticked. It is safe to run twice, because existing issues are skipped. The script is `scripts/bootstrap.py`, and it reads the tables below and in `DECISIONS.md`, `CHALLENGES.md`, and `QUESTS.md`.
 
 Events are not created automatically. Create each one after the lab confirms the date.
 
@@ -48,10 +48,10 @@ Also create:
 |---|---|
 | Box check log (standing issue for weekly check reports) | `needs owner` |
 | Build day sign-up (open at about T+12 weeks) | `needs owner` |
-| One issue per bounty in `BOUNTIES.md`, titled "Bounty (points): job" | `bounty` |
+| One issue per quest in `QUESTS.md`, titled "Quest (points): job" | `quest` |
 | Confirm with the lab whether parcels can be received, then remove the notice in `ASKS.md` | `needs owner` |
 
-Also create the `ask`, `bounty`, `decision`, `challenge`, and `event` labels. The "Ask for a part" and "This won't work because" forms need their labels to exist.
+Also create the `ask`, `quest`, `decision`, `challenge`, and `event` labels. The "Ask for a part" and "This won't work because" forms need their labels to exist.
 
 Create one `challenge` issue for each row in the table in `CHALLENGES.md`, so people can pile on.
 
