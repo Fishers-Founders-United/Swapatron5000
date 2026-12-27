@@ -65,14 +65,15 @@ These people made Swapatron real. Thank you, loudly.
 
 | # | Who | Points |
 |---|---|---|
-| 1 | <img src="https://github.com/logicwormNS.png?size=48" width="24" height="24" alt=""> **[@logicwormNS](https://github.com/logicwormNS)** (Spark) | 1 |
-| 2 | <img src="https://github.com/starlight333.png?size=48" width="24" height="24" alt=""> **[@starlight333](https://github.com/starlight333)** (Spark) | 1 |
+| 1 | <img src="https://github.com/starlight333.png?size=48" width="24" height="24" alt=""> **[@starlight333](https://github.com/starlight333)** (Spark) | 2 |
+| 2 | <img src="https://github.com/logicwormNS.png?size=48" width="24" height="24" alt=""> **[@logicwormNS](https://github.com/logicwormNS)** (Spark) | 1 |
 | 3 | *Waiting for:* **The Skeptic.** Says "this won't work because..." and is right, which is why it ends up working. | ? |
 | 4 | *Waiting for:* **The First-Timer.** Has never touched GitHub or a soldering iron, and shows up anyway. | ? |
 | 5 | *Waiting for:* **The Keeper.** Checks on Swapatron every week and expects no applause. Gets applause. | ? |
 
 **Latest thank-yous**
 
+- Thank you [@starlight333](https://github.com/starlight333) for reviewing the web page at phone width and listing what was confusing
 - Thank you [@starlight333](https://github.com/starlight333) for keeping the timeline dates on one line
 - Thank you [@logicwormNS](https://github.com/logicwormNS) for suggesting a standard storage bin with its size and a store link
 

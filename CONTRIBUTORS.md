@@ -10,10 +10,10 @@ Points are for fun and for thanks. Giving a part is always 1 point, whatever it 
 
 | Rank | Contributor | Points | Level | Contributions |
 |---|---|---|---|---|
-| 1 | [@logicwormNS](https://github.com/logicwormNS) | 1 | Spark | 1 |
-| 1 | [@starlight333](https://github.com/starlight333) | 1 | Spark | 1 |
+| 1 | [@starlight333](https://github.com/starlight333) | 2 | Spark | 2 |
+| 2 | [@logicwormNS](https://github.com/logicwormNS) | 1 | Spark | 1 |
 
 ## The wall
 
 - [@logicwormNS](https://github.com/logicwormNS) (Spark): Ideas
-- [@starlight333](https://github.com/starlight333) (Spark): Code and electronics
+- [@starlight333](https://github.com/starlight333) (Spark): Code and electronics, Docs and signs
